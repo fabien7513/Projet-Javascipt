@@ -1,0 +1,13 @@
+let question = {
+    sentence: "quelle est la couleur de la mer ?",
+    responses : ["bleu","vert","jaune","noir"],
+    goodAnswer: "bleu"
+}
+
+console.log(question.sentence);
+
+
+for (let i = 0; i < question.responses.length; i++) {
+    console.log(question.responses[i]);
+
+}
